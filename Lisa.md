@@ -1,0 +1,7 @@
+# DLC
+
+# Team Canvas
+In de team canvas had ik als persoonlijk doel opgeschreven dat ik beter wil worden met CSS, en dan vooral flexbox of grid. Ik heb voor de profilecard gallery voornamelijk grid gebruikt, wat ik nog niet eerder had gedaan. Ik heb met CSS tricks en een aantal youtube videos er al vrij veel over geleerd, en ik denk dat ik er nu een goede basiskennis van heb. 
+
+# Kampvuursessie
+Tijdens de kampvuursessie hebben we het gehad over de samenwerking. Ik had hier eigenlijk niks op aan te merken. Het ging erg goed. Iedereen nam zijn verantwoordelijkheid en deed wat er gedaan moest worden. 
