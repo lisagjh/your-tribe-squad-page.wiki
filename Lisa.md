@@ -9,5 +9,3 @@ In de team canvas had ik als persoonlijk doel opgeschreven dat ik beter wil word
 # Kampvuursessie
 Tijdens de kampvuursessie hebben we het gehad over de samenwerking. Ik had hier eigenlijk niks op aan te merken. Het ging erg goed. Iedereen nam zijn verantwoordelijkheid en deed wat er gedaan moest worden. Enige tips waren om wat vaker te pushen, maar ook dat viel mee. We hebben elkaar daar niet mee in de weg gezeten.
 
-
-***
