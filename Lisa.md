@@ -8,6 +8,8 @@ Dit project zijn we begonnen met Miro. Hier heeft iedereen zijn visitekaartje en
 Voor dit project heb ik de profilecard gallery gemaakt. Ik ben begonnen met het schetsen van een aantal ideeen. Het main design dat we hebben gebruikt is van Mirac, maar ik heb wel een schets van mij gebruikt voor de profilecard gallery. 
 
 <img width="450" alt="Scherm­afbeelding 2023-09-20 om 14 45 22" src="https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/24efb7e8-c681-433b-81a1-ea17650b711d">
+<img width="491" alt="Scherm­afbeelding 2023-09-20 om 14 46 19" src="https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/eb5a10c5-ca80-476e-add1-4fde5a1a0200">
+
 
 
 Met feedback van een aantal tweedejaars heb ik dit wel aangepast. Zo is er in mijn originele schets een aside, waarvan ik eigenlijk niet wist wat ik er in wilde zetten. Hij was een beetje leeg, dus heb het uiteindelijk helemaal weg gelaten. 
