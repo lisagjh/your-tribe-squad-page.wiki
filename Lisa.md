@@ -4,8 +4,8 @@ Ik ben begonnen met het schetsen van een aantal ideeen. Het main design dat we h
 Ook heb ik veel gehad aan de feedback van Amir. Die heeft mij ook geholpen met de media query van de gallery. Ook gaf hij de tip om volgende keer te starten met een mobile first ontwerp, wat ik zeker zal onthouden. Ik had ook wat issuess gekregen van Daan, dat was meer op de semantiek van de HTML. Aan de hand hiervan heb ik de `<div>`s vervangen door `<section>s.
 !! VOEG SCHETSEN TOE
 
-# Team Canvas
-In de team canvas had ik als persoonlijk doel opgeschreven dat ik beter wil worden met CSS, en dan vooral flexbox of grid. Ik heb voor de profilecard gallery voornamelijk grid gebruikt, wat ik nog niet eerder had gedaan. Ik heb met CSS tricks en een aantal youtube videos er al vrij veel over geleerd, en ik denk dat ik er nu een goede basiskennis van heb. 
+# Team Canvas en doelen
+In de team canvas had ik als persoonlijk doel opgeschreven dat ik beter wil worden met CSS, en dan vooral flexbox of grid. Ik heb voor de profilecard gallery voornamelijk grid gebruikt, wat ik nog niet eerder had gedaan. Ik heb met CSS tricks en een aantal youtube videos er al vrij veel over geleerd, en ik denk dat ik er nu een goede basiskennis van heb. Ik heb nu ook een veel betere kennis van CSS, en ben niet meer dingen random aan het aanpassen en aan het kijken wat er gebeurt. Ik vind het nog wel lastig om een goede breakdownschets te maken, en te bedenken wat alles zou moeten zijn en hoe ik dat kan maken. Dit is iets waar ik volgende sprint verder aan wil werken. 
 
 
 # Kampvuursessie
