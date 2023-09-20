@@ -15,7 +15,7 @@ Aan de hand van de schetsen zijn we verder gaan bedenken hoe we willen dat het e
 Na het maken van de schetsen zijn we begonnen met bouwen. Mirac heeft grotendeels de pagina van de deur gemaakt. Bibek heeft de dag nacht switch, de navbar en nog een aantal andere dingen gemaakt. Lisa heeft de profilecard gallery pagina gemaakt. We hebben op momenten dat we niet op school waren contact gehad via whatsapp, en elkaar via daar up to date gehouden over de voortgang. 
 
 # Integreren
-In week 3 van sprint 1 zijn we begonnen met al onze delen goed samen te voegen, zorgen dat alles werkt en er goed uitziet. 
+In week 3 van sprint 1 zijn we begonnen met al onze delen goed samen te voegen, zorgen dat alles werkt en er goed uitziet. Hier hebben we de navbar en switch, de deur, en de profilecard gallery eindelijk samengevoegd tot een pagina. 
 
 # Testen
-
+Hier hebben we gewoon gekeken of het werkt en nog paar dingetjes aangepast.
