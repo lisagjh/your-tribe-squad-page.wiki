@@ -1,5 +1,6 @@
 # DLC en mijn werk
 Voor dit project heb ik de profilecard gallery gemaakt. 
+Ben begonnen met het schetsen van een aantal ideeen. 
 !! VOEG SCHETSEN TOE
 
 # Team Canvas
