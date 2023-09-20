@@ -1,6 +1,9 @@
 Welkom op de wiki van onze Squad Page. 
 _Gemaakt door: Bibek, Mirac & Lisa._
 
+***
+
+
 # Analyseren
 Aan het begin van dit project zijn we begonnen met schetsen. Daarna hebben we als groep naar de schetsen gekeken, en besloten om voor een ontwerp van Mirac te kiezen. 
 Ook hebben we een team canvas gemaakt, zoals hieronder te zien is.
@@ -19,3 +22,4 @@ In week 3 van sprint 1 zijn we begonnen met al onze delen goed samen te voegen, 
 
 # Testen
 Hier hebben we gewoon gekeken of het werkt en nog paar dingetjes aangepast.
+
