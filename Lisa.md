@@ -1,4 +1,8 @@
 # DLC en mijn werk
+Dit project zijn we begonnen met Miro. Hier heeft iedereen zijn visitekaartje en een aantal fotos ter inspiratie in gezet, zoals hier onder te zien is.
+![Screenshot 2023-09-20 at 10-52-51 Teamcanvas 23_24](https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/00566646-f9f8-4541-8cc8-6b2e016b1659)
+![Screenshot 2023-09-20 at 10-53-20 Teamcanvas 23_24](https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/26169d4d-4146-4536-8ec4-ccdd2453155d)
+
 Voor dit project heb ik de profilecard gallery gemaakt. 
 Ik ben begonnen met het schetsen van een aantal ideeen. Het main design dat we hebben gebruikt is van Mirac, maar ik heb wel een schets van mij gebruikt voor de profilecard gallery. Met feedback van een aantal tweedejaars heb ik dit wel aangepast. Zo is er in mijn originele schets een aside, waarvan ik eigenlijk niet wist wat ik er in wilde zetten. Hij was een beetje leeg, dus heb het uiteindelijk helemaal weg gelaten. 
 Ook heb ik veel gehad aan de feedback van Amir. Die heeft mij ook geholpen met de media query van de gallery. Ook gaf hij de tip om volgende keer te starten met een mobile first ontwerp, wat ik zeker zal onthouden. Ik had ook wat issues gekregen van Daan, dat was meer op de semantiek van de HTML. Aan de hand hiervan heb ik de `<div>`s vervangen door `section`s. 
