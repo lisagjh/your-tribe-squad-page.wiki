@@ -1,6 +1,7 @@
 # DLC en mijn werk
 Voor dit project heb ik de profilecard gallery gemaakt. 
-Ben begonnen met het schetsen van een aantal ideeen. 
+Ik ben begonnen met het schetsen van een aantal ideeen. Het main design dat we hebben gebruikt is van Mirac, maar ik heb wel een schets van mij gebruikt voor de profilecard gallery. Met feedback van een aantal tweedejaars heb ik dit wel aangepast. Zo is er in mijn originele schets een aside, waarvan ik eigenlijk niet wist wat ik er in wilde zetten. Hij was een beetje leeg, dus heb het uiteindelijk helemaal weg gelaten. 
+Ook heb ik veel gehad aan de feedback van Amir. Die heeft mij ook geholpen met de media query van de gallery. Ook gaf hij de tip om volgende keer te starten met een mobile first ontwerp, wat ik zeker zal onthouden. Ik had ook wat issuess gekregen van Daan, dat was meer op de semantiek van de HTML. Aan de hand hiervan heb ik de <div>'s vervangen door <section>'s.
 !! VOEG SCHETSEN TOE
 
 # Team Canvas
