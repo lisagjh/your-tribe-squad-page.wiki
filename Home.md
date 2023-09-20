@@ -6,10 +6,12 @@ Ook hebben we een team canvas gemaakt, zoals hieronder te zien is.
 <img width="933" alt="Scherm­afbeelding 2023-09-20 om 10 07 41" src="https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/a7a140a7-6861-4510-83a6-4948b2bb0e53">
 
 # Ontwerpen
-Aan de hand van de schetsen zijn we verder gaan bedenken hoe we willen dat het eruit komt te zien. We wilden naast de deur die je een willekeurig kaartje laat zien, ook een soort gallery, waar je een overzicht heb van alle kaartjes van squad 1D. 
+Aan de hand van de schetsen zijn we verder gaan bedenken hoe we willen dat het eruit komt te zien. We wilden naast de deur die je een willekeurig kaartje laat zien, ook een soort gallery, waar je een overzicht heb van alle kaartjes van squad 1D. Ook wilden we dat de deur en het landschap een dag en nachtmodus kreeg, met een switch. Met deze ideeen zijn we verder gaan schetsen. 
+
+!!VOEG SCHETSEN TOE.
 
 # Bouwen
-
+Na het maken van de schetsen zijn we begonnen met bouwen. Mirac heeft grotendeels de pagina van de deur gemaakt. Bibek heeft de dag nacht switch, de navbar en nog een aantal andere dingen gemaakt. Lisa heeft de profilecard gallery pagina gemaakt. We hebben op momenten dat we niet op school waren contact gehad via whatsapp, en elkaar via daar up to date gehouden over de voortgang. 
 
 # Integreren
 
