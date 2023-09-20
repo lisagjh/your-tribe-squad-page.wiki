@@ -3,6 +3,19 @@
 
 
 
+## 
+
+- ontwerpen: 
+
+We waren met zijn alle begonnen met het inspiratie opdoen, dit deden we door te kijken naar squad pages van 2e jaars. Uiteindelijk was het ons gelukt om op een eigen idee/ontwerp te komen. Onderin staan mijn schetsen. 
+
+- bouwen: 
+
+We hadden een goede taakverdeling waarmee we meteen aan de slag konden. Ik was begonnen met het maken van een dark-theme button. Dus een button die je in klikt en een donkere thema kunt geven aan je website, en ook kun je terug switchen. Uiteindelijk heb ik ook een nav-bar gemaakt waarin de menu kwam te staan. Hij had ook een dropdown, dus als je erover heen hovert heb je een dropdown met linkjes.
+
+- 
+
+
 
 
 
