@@ -3,17 +3,10 @@
 
 
 
-## 
+## Teamcanvas
 
-- ontwerpen: 
 
-We waren met zijn alle begonnen met het inspiratie opdoen, dit deden we door te kijken naar squad pages van 2e jaars. Uiteindelijk was het ons gelukt om op een eigen idee/ontwerp te komen. Onderin staan mijn schetsen. 
-
-- bouwen: 
-
-We hadden een goede taakverdeling waarmee we meteen aan de slag konden. Ik was begonnen met het maken van een dark-theme button. Dus een button die je in klikt en een donkere thema kunt geven aan je website, en ook kun je terug switchen. Uiteindelijk heb ik ook een nav-bar gemaakt waarin de menu kwam te staan. Hij had ook een dropdown, dus als je erover heen hovert heb je een dropdown met linkjes.
-
-- 
+- is onze teamcanvas hadden we persoonlijke doelen gezet en gezamenlijke doelen. onze main goal was eigenlijk de squadpage in elkaar zetten en dat is ook gelukt. Mijn persoonlijke doelen waren, beter worden in html en css, en dat is ook redelijk goed gelukt. Toch heb ik niet heel veel flexbox en grid gebruikt terwijl ik dat wel als doel had, maar daar kan ik dan de volgende sprints mee verder gaan, en wat meer op focussen. 
 
 
 
