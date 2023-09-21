@@ -34,6 +34,8 @@ Hier is een breakdown schets. Ik heb nog wel moeite met breakdown schetsen want,
 ![20230920_103836](https://github.com/lisagjh/your-tribe-squad-page/assets/144009662/ccf57b16-f209-4fb4-b0b1-b9b4a701eebb)
 
 
+
+Dit is mijn eindschets. 
 ![20230920_103848](https://github.com/lisagjh/your-tribe-squad-page/assets/144009662/3b350f02-7d68-4087-a277-a7b2b88ae647)
 
 
