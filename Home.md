@@ -12,8 +12,7 @@ Ook hebben we een team canvas gemaakt, zoals hieronder te zien is.
 
 # Ontwerpen
 Aan de hand van de schetsen zijn we verder gaan bedenken hoe we willen dat het eruit komt te zien. We wilden naast de deur die je een willekeurig kaartje laat zien, ook een soort gallery, waar je een overzicht heb van alle kaartjes van squad 1D. Ook wilden we dat de deur en het landschap een dag en nachtmodus kreeg, met een switch. Met deze ideeen zijn we verder gaan schetsen. 
-
-!!VOEG SCHETSEN TOE.
+De schetsen zijn te bekijken in de wikis van elk groepslid.
 
 # Bouwen
 Na het maken van de schetsen zijn we begonnen met bouwen. Mirac heeft grotendeels de pagina van de deur gemaakt. Bibek heeft de dag nacht switch, de navbar en nog een aantal andere dingen gemaakt. Lisa heeft de profilecard gallery pagina gemaakt. We hebben op momenten dat we niet op school waren contact gehad via whatsapp, en elkaar via daar up to date gehouden over de voortgang. 
