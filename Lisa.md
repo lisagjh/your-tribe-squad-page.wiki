@@ -15,7 +15,7 @@ Hier onder zijn 2 versies te zien. Uiteindelijk heb ik een soort combi van de tw
 
 Met feedback van een aantal tweedejaars heb ik dit wel aangepast. Zo is er in mijn originele schets een aside, waarvan ik eigenlijk niet wist wat ik er in wilde zetten. Hij was een beetje leeg, dus heb het uiteindelijk helemaal weg gelaten. 
 Ook heb ik veel gehad aan de feedback van Amir. Die heeft mij ook geholpen met de media query van de gallery. Ook gaf hij de tip om volgende keer te starten met een mobile first ontwerp, wat ik zeker zal onthouden. Ik had ook wat issues gekregen van Daan, dat was meer op de semantiek van de HTML. Aan de hand hiervan heb ik de `<div>`s vervangen door `section`s. 
-Zoals ik al zei heb ik de feedback van de tweedejaars toegepast. Zo heb ik de issues van mijn deel bekeken, eventueel dingen aangepast of de feedback genoteerd voor het volgende project en gesloten. Hieronder een screenshot van de gesloten issues. 
+Zoals ik al zei heb ik de feedback van de tweedejaars toegepast. Zo heb ik de issues van mijn deel bekeken, eventueel dingen aangepast of de feedback genoteerd voor het volgende project en gesloten. Hieronder een screenshot van de gesloten issues. Link: https://github.com/Miracc38/Squad-Page/issues 
 ![Screenshot 2023-09-20 at 14-13-43 Miracc38_Squad-Page Squad Page by Mirac Bibek   Lisa](https://github.com/lisagjh/your-tribe-squad-page/assets/131701505/85fb07da-d896-4dc6-9ed2-cfac19679413)
 
 
